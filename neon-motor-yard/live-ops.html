@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Neon Motor Yard Market Bulletin</title>
+  <style>
+    :root { color-scheme: dark; --bg: #070816; --panel: #171e42; --line: #314472; --cyan: #31d7ff; --yellow: #ffd447; --green: #4bea91; --white: #fff8e8; --muted: #c0cae2; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: radial-gradient(circle at 85% 0, rgba(233, 66, 255, .15), transparent 26rem), var(--bg); color: var(--white); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
+    nav { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+    h1 { margin: 0 0 12px; color: var(--yellow); font-size: 36px; }
+    p, li { line-height: 1.55; color: var(--muted); }
+    .panel { margin-top: 18px; padding: 20px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); }
+    .panel:first-of-type { border: 2px solid var(--green); }
+    a { color: var(--cyan); }
+    code { color: var(--green); }
+  </style>
+</head>
+<body>
+  <main>
+    <nav aria-label="Site links"><a href="./">Neon Motor Yard</a><a href="./support.html">Support</a><a href="./privacy.html">Privacy</a></nav>
+    <h1>Market Bulletin</h1>
+    <p>This page hosts the live market configuration for Neon Motor Yard.</p>
+
+    <section class="panel">
+      <p><strong>Current configuration</strong></p>
+      <p><a href="./live-ops.json">live-ops.json</a></p>
+      <p>The app fetches this small HTTPS file when remote configuration is enabled. Debug builds may use an in-app override.</p>
+    </section>
+
+    <section class="panel">
+      <p><strong>Configuration scope</strong></p>
+      <ul>
+        <li>Market refresh timing</li>
+        <li>Feature and scheduled-event availability</li>
+        <li>Optional player-facing bulletin copy</li>
+      </ul>
+      <p>Core economy formulas and unreleased content remain inside the app.</p>
+    </section>
+  </main>
+</body>
+</html>
