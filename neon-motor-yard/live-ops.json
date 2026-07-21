@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "revision": "neon-motor-yard-night-market-001",
+  "updatedAt": "2026-07-20T12:00:00Z",
+  "minimumSupportedBuild": 14,
+  "launch": {
+    "showSyncOverlayOnColdStart": true,
+    "requestTimeoutSeconds": 4
+  },
+  "market": {
+    "tickIntervalSeconds": 60
+  },
+  "flags": {
+    "liveMarketEnabled": true,
+    "randomEventsEnabled": true,
+    "scheduledEventsEnabled": true
+  },
+  "scheduledEvent": {
+    "isEnabled": false,
+    "code": "",
+    "startAt": null,
+    "endAt": null,
+    "headline": null,
+    "summary": null
+  }
+}
